@@ -1,4 +1,5 @@
-# EC601_Ananya_Heewon_Avishi
+# EC601 Autonomous Medical Imaging Software Compatibility Application for Hospitals 
+
 This repository is for our EC601 project to place our documents and track our progress. 
 
 Project Background:
